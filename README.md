@@ -2,6 +2,16 @@
 
 Is this company expanding or contracting, and if so, why?
 
+## Dashboard
+![E-Commerce Health Monitor Dashboard](dashboard.png)
+
+## Files
+- `ecommerce_health_monitor.sql` — all SQL analyses
+- `E-Commerce_Health_Monitor.twb` — Tableau workbook
+- `schema.sql` — database structure
+- `seed.sql` — sample data
+- `dashboard.png` — dashboard screenshot
+
  Summary
 
 This project is a five-chapter SQL diagnostic for an online retailer. It doesn't end with "here is a query." It is designed to address the issues that a leadership team would genuinely ask, such as where the funds are coming from, who is purchasing, what is profitable, what is failing, and what has to be changed on Monday morning.
